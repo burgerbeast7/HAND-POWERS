@@ -1,10 +1,12 @@
 # Hand Powers
 
+**Live Demo:** [Hand Powers](https://hand-powers.vercel.app/)
+
 An interactive browser experiment that uses hand gestures and a webcam to control real-time visual effects, Doctor Strange Eldritch rings, and Spider-Man webs.
 
 Built with MediaPipe Hand Landmarker, Three.js, WebGL shaders, and Vite, it combines the live camera feed with a glowing, posterized frame that responds naturally to movement.
 
-Owned and maintained by **Kunal Chauhan** — [Portfolio](https://kunalchauhan-dev.vercel.app/) · [GitHub Repository](https://github.com/burgerbeast7/HAND-POWERS).
+Owned and maintained by **Kunal Chauhan** — [Live App](https://hand-powers.vercel.app/) · [Portfolio](https://kunalchauhan-dev.vercel.app/) · [GitHub Repository](https://github.com/burgerbeast7/HAND-POWERS).
 
 ## Features
 
