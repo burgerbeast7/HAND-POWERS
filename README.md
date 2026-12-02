@@ -115,6 +115,17 @@ Preview the build locally:
 npm run preview
 ```
 
+## Deploy on Vercel
+
+This repository includes `vercel.json` preconfigured for Vite, MediaPipe WASM/model headers, and camera permissions:
+
+- **Framework Preset:** `Vite`
+- **Build Command:** `npm run build`
+- **Output Directory:** `dist`
+- **Node.js Version:** `18+`
+
+Import `https://github.com/burgerbeast7/HAND-POWERS` into Vercel and deploy directly.
+
 ## MediaPipe Assets
 
 The preparation script copies the MediaPipe WASM runtime and downloads `hand_landmarker.task` when needed.

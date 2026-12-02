@@ -13,6 +13,9 @@
     "url": "git+https://github.com/burgerbeast7/HAND-POWERS.git"
   },
   "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "scripts": {
     "prepare-assets": "node scripts/prepare.mjs",
     "postinstall": "node scripts/prepare.mjs",
