@@ -1,0 +1,30 @@
+{
+  "name": "hand-powers",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": {
+    "name": "Kunal Chauhan",
+    "url": "https://kunalchauhan-dev.vercel.app/"
+  },
+  "homepage": "https://kunalchauhan-dev.vercel.app/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/burgerbeast7/HAND-POWERS.git"
+  },
+  "type": "module",
+  "scripts": {
+    "prepare-assets": "node scripts/prepare.mjs",
+    "postinstall": "node scripts/prepare.mjs",
+    "dev": "vite",
+    "build": "node scripts/prepare.mjs && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^0.10.14",
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
